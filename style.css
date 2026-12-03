@@ -6,3 +6,8 @@ body{
 div{
     margin-bottom: 20px;
 }
+body{
+    background: url("https://images.squarespace-cdn.com/content/v1/52143a7ae4b0f9bd8308dc73/467220c7-6c9f-46fd-b659-f75020ab4aea/mili_group_fix.jpg?format=2500w");
+    text-shadow: 0 0 1em black, 0 0 1em black, 0 0 1em black;
+    color: white;
+}
