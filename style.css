@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Titan+One&family=Zen+Kaku+Gothic+Antique&display=swap');
 body{
     text-align: center;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
@@ -10,4 +11,12 @@ body{
     background: url("https://images.squarespace-cdn.com/content/v1/52143a7ae4b0f9bd8308dc73/467220c7-6c9f-46fd-b659-f75020ab4aea/mili_group_fix.jpg?format=2500w");
     text-shadow: 0 0 1em black, 0 0 1em black, 0 0 1em black;
     color: white;
+}
+.photo-div > img{
+    max-height: 700px;
+    max-width: 500px;
+}
+.photo-div{
+    display: flex;
+    align-items: center;
 }
